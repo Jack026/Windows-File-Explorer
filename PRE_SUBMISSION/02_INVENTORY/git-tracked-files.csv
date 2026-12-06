@@ -1,0 +1,147 @@
+relative_path,mode,blob_sha,stage,size_bytes,extension,file_category,working_tree_status,module_id
+.github/workflows/ci.yml,100644,22057ab6ad1448b95868d6cebfaeca24c713c5a3,0,476,.yml,9. Build and release configuration,clean,MOD-14
+.github/workflows/release.yml,100644,15e5ce29fc249d177ea2477c280645684c1b55b7,0,759,.yml,9. Build and release configuration,clean,MOD-14
+.gitignore,100644,e3060bf528a2cb78488e77942eaf8642293591fe,0,194,<none>,4. Configuration,clean,UNMAPPED
+build/certificate.cer,100644,d552b4fb1016ffd44ec5a833f272c12135f7a5d5,0,850,.cer,9. Build and release configuration,clean,UNMAPPED
+electron-builder.json,100644,82699d547d4bf86b1da7ac447171b298913f66ad,0,1091,.json,9. Build and release configuration,clean,MOD-14
+electron/icon.ico,100644,0393f935b97a63a9f155cb8914cbd51a93ec9b7f,0,85701,.ico,12. Other,clean,UNMAPPED
+electron/icon.png,100644,22c6d214e3965747198038819e06925553f19d3e,0,684386,.png,12. Other,clean,UNMAPPED
+electron/main.cjs,100644,1666287adab65ef59cada5c9868ee6dcc7185d4e,0,3597,.cjs,1. Original application source,clean,MOD-01
+electron/preload.cjs,100644,c03402e9ea54745f0ae6de82016e75217d428656,0,564,.cjs,1. Original application source,clean,MOD-01
+index.html,100644,c53fbefaf2673b5e4b97870d2283a4f2f33ff255,0,895,.html,1. Original application source,clean,MOD-14
+LICENSE,100644,61f31b4457126413795a607db5ad038c08ba32d9,0,1085,<none>,5. Documentation,clean,UNMAPPED
+package-lock.json,100644,932edb758afe63403fb252b81cb301b237aa9a10,0,248676,.json,4. Configuration,clean,MOD-14
+package.json,100644,58fe00268a7aee0db2a4df841f7f4c98f50c35d1,0,1700,.json,4. Configuration,clean,MOD-14
+public/favicon.ico,100644,0393f935b97a63a9f155cb8914cbd51a93ec9b7f,0,85701,.ico,12. Other,clean,UNMAPPED
+public/icon.ico,100644,0393f935b97a63a9f155cb8914cbd51a93ec9b7f,0,85701,.ico,12. Other,clean,UNMAPPED
+public/icon.png,100644,22c6d214e3965747198038819e06925553f19d3e,0,684386,.png,12. Other,clean,UNMAPPED
+README.md,100644,5f3cd7fe22d84c93c31122e894ecad84a4c92035,0,9736,.md,5. Documentation,clean,UNMAPPED
+release/BUILD-REPORT.md,100644,1399d5a52cdeab63aca0f6fe7dda6d23f2d53e21,0,5514,.md,6. Engineering reports,clean,UNMAPPED
+release/certificate.cer,100644,d552b4fb1016ffd44ec5a833f272c12135f7a5d5,0,850,.cer,9. Build and release configuration,clean,UNMAPPED
+release/FEATURE-COMPLETION-MATRIX.md,100644,057f48b3ed9b7051f83523a130a1c25f1f4edf8b,0,7065,.md,5. Documentation,clean,UNMAPPED
+release/FINAL-BUILD-REPORT.md,100644,29b06961b0914bfe8408a7204b4df52a477b2f64,0,4852,.md,6. Engineering reports,clean,UNMAPPED
+release/Install-Certificate.bat,100644,a984a9b65680ebd94a4ace533510d4e294aefee5,0,379,.bat,3. Scripts,clean,MOD-13
+release/KNOWN-LIMITATIONS.md,100644,1e3ba7a8f05af9de5c154a20f83d9f2b75b4f2bd,0,1781,.md,5. Documentation,clean,UNMAPPED
+release/PERFORMANCE-REPORT.md,100644,e9c0eecdb92b680f3e603eaf11ee100211faf790,0,2284,.md,7. Benchmark data,clean,UNMAPPED
+release/PHASE1-RELEASE-REPORT.md,100644,bd55fe85132c3a82ea3fd9038327c4cd659faa7a,0,5062,.md,6. Engineering reports,clean,UNMAPPED
+release/PHASE2-RELEASE-REPORT.md,100644,05a6beddb684acbf8febe205288db2002328401f,0,7064,.md,6. Engineering reports,clean,UNMAPPED
+release/PHASE3-RELEASE-REPORT.md,100644,82e5e6e44958b724e25b7b744232ef0ec920e379,0,7111,.md,6. Engineering reports,clean,UNMAPPED
+release/PHASE4-RELEASE-REPORT.md,100644,47b7cf0e493d1f30c3e817a2193797187ee445f7,0,7881,.md,6. Engineering reports,clean,UNMAPPED
+release/PHASE5-RELEASE-REPORT.md,100644,a7c7de7308db97ce297cf9687db2a328b298565c,0,9517,.md,6. Engineering reports,clean,UNMAPPED
+release/PHASE6-RELEASE-REPORT.md,100644,b8904f60590f508252aee3ed07ef6993cc7513ab,0,5482,.md,6. Engineering reports,clean,UNMAPPED
+release/PROJECT-ARCHITECTURE-REPORT.md,100644,25f162cb97b21e3acf423a301edf791469af753e,0,4805,.md,5. Documentation,clean,UNMAPPED
+release/SECURITY-AUDIT-REPORT.md,100644,3c0490fd590fd2afcd9b899e2c6563537334b2cd,0,4073,.md,8. Security records,clean,UNMAPPED
+release/Unblock-App.bat,100644,253ed792e4cc9af51035c9ad8406bc0c3d3004cb,0,448,.bat,3. Scripts,clean,MOD-13
+reports/APPLICATION-INVENTORY-REPORT.md,100644,e89989f55f261ae1e0d1fc9b5f5b85aaf998b8b0,0,4050,.md,6. Engineering reports,clean,UNMAPPED
+reports/CLEANUP-REPORT.md,100644,be2e683d5b6dafd8d7cff02405e593f035725627,0,4493,.md,6. Engineering reports,clean,UNMAPPED
+reports/DUPLICATE-REPORT.md,100644,e3d9df3e4165c1a203e13b169c77cf8e4deceec5,0,3640,.md,6. Engineering reports,clean,UNMAPPED
+reports/FOOTPRINT-ANALYSIS-REPORT.md,100644,5c472a4c699070c194eaedac964669959a1ecb61,0,3724,.md,6. Engineering reports,clean,UNMAPPED
+reports/LEFTOVER-CLEANUP-REPORT.md,100644,5d7832e1623149dcf3f252172268f2a502c2affd,0,2703,.md,6. Engineering reports,clean,UNMAPPED
+reports/PERFORMANCE-REPORT.md,100644,0bfc533b28b161f26ccd182793a67f5470a6c82f,0,3195,.md,7. Benchmark data,clean,UNMAPPED
+reports/PROJECT-AUDIT.md,100644,65a53f22c2261e34d050fdadb99c51ce0fd76c4c,0,5868,.md,6. Engineering reports,clean,UNMAPPED
+reports/SAFETY-TEST-REPORT.md,100644,d1ba9b6ff8431e36c5d3159deb20350c5c3af43d,0,2848,.md,8. Security records,clean,UNMAPPED
+reports/TESTING-REPORT.md,100644,195adda30dad43e40d5fbdd1bbfba72967196f3e,0,4758,.md,6. Engineering reports,clean,UNMAPPED
+reports/UNINSTALL-REPORT.md,100644,b65844544f7950a2f5d6a984dd7f591f85698613,0,3711,.md,6. Engineering reports,clean,UNMAPPED
+resources/icons/master-transparent-1254.png,100644,22c6d214e3965747198038819e06925553f19d3e,0,684386,.png,12. Other,clean,UNMAPPED
+resources/icons/png/1024x1024.png,100644,63295b54988768ced90a0f7e1c992b826a71c599,0,505285,.png,12. Other,clean,UNMAPPED
+resources/icons/png/128x128.png,100644,81fa0463ba0aeec61a4122659416827fe7f6454a,0,14742,.png,12. Other,clean,UNMAPPED
+resources/icons/png/144x144.png,100644,58fb3b4e1c4fe484baec86d22c8e0e7a0445fafe,0,17699,.png,12. Other,clean,UNMAPPED
+resources/icons/png/150x150.png,100644,146e27c032d2f4d3b7b605d33e15d982f8f5034b,0,18923,.png,12. Other,clean,UNMAPPED
+resources/icons/png/160x160.png,100644,317635f58e240a294db9d1895ba63a98aa7696b5,0,20815,.png,12. Other,clean,UNMAPPED
+resources/icons/png/16x16.png,100644,3b23f733977e0f66b784bba1ab84d8b172003309,0,740,.png,12. Other,clean,UNMAPPED
+resources/icons/png/180x180.png,100644,171bd4a9617ed35dd38175993315b5dc68c1b564,0,24849,.png,12. Other,clean,UNMAPPED
+resources/icons/png/192x192.png,100644,309cfbd9448f3ffe710f529350e5925e9d8bcd9a,0,27726,.png,12. Other,clean,UNMAPPED
+resources/icons/png/20x20.png,100644,af94e9e553c94a8fc6aad9ac7f826c3a103632e4,0,963,.png,12. Other,clean,UNMAPPED
+resources/icons/png/24x24.png,100644,8a43694db9372c7bef8be62a6fd2f3661761a52b,0,1267,.png,12. Other,clean,UNMAPPED
+resources/icons/png/256x256.png,100644,9d4ef86835dce62cc0bd9bf9683a5ff51e6ca623,0,43193,.png,12. Other,clean,UNMAPPED
+resources/icons/png/28x28.png,100644,ef20f11313d55ba5b70d29f35fd95342742c82c6,0,1552,.png,12. Other,clean,UNMAPPED
+resources/icons/png/300x300.png,100644,2de8bb375a6e93526d69095e7bcdd5a508a6dbd5,0,55475,.png,12. Other,clean,UNMAPPED
+resources/icons/png/30x30.png,100644,1e063d063c1d26967213f1391802e663181a097a,0,1716,.png,12. Other,clean,UNMAPPED
+resources/icons/png/310x310.png,100644,1f4ea3ecfa87fc3fa3707370bd434091be47c25c,0,58840,.png,12. Other,clean,UNMAPPED
+resources/icons/png/32x32.png,100644,524ac812992c6dd09a80d9ad5da764130079d24f,0,1909,.png,12. Other,clean,UNMAPPED
+resources/icons/png/36x36.png,100644,ab0bb49ac45a47ba3e71505a95b9eb7b2a1a57f4,0,2250,.png,12. Other,clean,UNMAPPED
+resources/icons/png/384x384.png,100644,a24558ac0d36df9f77d07e1003c5d9300f933b6c,0,84204,.png,12. Other,clean,UNMAPPED
+resources/icons/png/40x40.png,100644,a9da46dae066ba09d0dfdba4dcd6a404d4f67773,0,2533,.png,12. Other,clean,UNMAPPED
+resources/icons/png/44x44.png,100644,968bd39dc3be6d02ca003d132f41287cba7d8b72,0,2940,.png,12. Other,clean,UNMAPPED
+resources/icons/png/48x48.png,100644,42097c67d0a332fe0691b13660f5495da3841b19,0,3353,.png,12. Other,clean,UNMAPPED
+resources/icons/png/512x512.png,100644,6e815cf6fba72acfaab21263f099e26af014d43a,0,137655,.png,12. Other,clean,UNMAPPED
+resources/icons/png/60x60.png,100644,b759c0d5c80d9ef9ece5f77ac16fa29e46924fe8,0,4648,.png,12. Other,clean,UNMAPPED
+resources/icons/png/64x64.png,100644,0f722007cfa00a21e420aa0e9bf43fe808441f39,0,5119,.png,12. Other,clean,UNMAPPED
+resources/icons/png/72x72.png,100644,0860f3be47d009aee2474e01318734fe5fe7038a,0,6144,.png,12. Other,clean,UNMAPPED
+resources/icons/png/768x768.png,100644,ac86126f98c701a52e0ed761a5843b81e9ce163c,0,297658,.png,12. Other,clean,UNMAPPED
+resources/icons/png/80x80.png,100644,fef263ec4a8a5f4bdb40a66e98f08e526f230008,0,7211,.png,12. Other,clean,UNMAPPED
+resources/icons/png/96x96.png,100644,3c5a0a562c1619a4a0c289a4a7737cc22f3fba75,0,9570,.png,12. Other,clean,UNMAPPED
+resources/icons/README.txt,100644,c962743723e3c4f4642590504cf5dd12de1bbd35,0,554,.txt,5. Documentation,clean,UNMAPPED
+resources/icons/tauri/128x128.png,100644,81fa0463ba0aeec61a4122659416827fe7f6454a,0,14742,.png,12. Other,clean,UNMAPPED
+resources/icons/tauri/128x128@2x.png,100644,9d4ef86835dce62cc0bd9bf9683a5ff51e6ca623,0,43193,.png,12. Other,clean,UNMAPPED
+resources/icons/tauri/32x32.png,100644,524ac812992c6dd09a80d9ad5da764130079d24f,0,1909,.png,12. Other,clean,UNMAPPED
+resources/icons/tauri/icon.ico,100644,0393f935b97a63a9f155cb8914cbd51a93ec9b7f,0,85701,.ico,12. Other,clean,UNMAPPED
+resources/icons/tauri/icon.png,100644,6e815cf6fba72acfaab21263f099e26af014d43a,0,137655,.png,12. Other,clean,UNMAPPED
+resources/icons/Windows-File-Explorer.ico,100644,0393f935b97a63a9f155cb8914cbd51a93ec9b7f,0,85701,.ico,12. Other,clean,UNMAPPED
+scripts/convert-png-to-ico.ps1,100644,e021f85d01a32765721ceb835a21808b20753ae6,0,600,.ps1,3. Scripts,clean,MOD-13
+scripts/generate-icon.ps1,100644,a8e0ecca8eaa76e623279b8a8865944d0707c7a7,0,1186,.ps1,3. Scripts,clean,MOD-13
+scripts/generate_cert.ps1,100644,573558fb4337f40603722e986269e534c03cf868,0,1305,.ps1,3. Scripts,clean,MOD-13
+scripts/query_installed_apps.ps1,100644,d67d7ec57962ffbe5e26974ee6c19d2b02be06b0,0,2187,.ps1,3. Scripts,clean,MOD-07
+scripts/run_qa_tests.ts,100644,0e20debb684bcd74a75bf08b83c4e64d78dfc806,0,11484,.ts,2. Test source code,clean,MOD-13
+scripts/test_apps_engine.ts,100644,cdceda09f0b78772cfea5f2e270323f47e0c4624,0,7195,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase1_core.ts,100644,c837fbb82942e72b66d2d4eb01cc400efa17729d,0,10165,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase2_storage.ts,100644,934d9748226779bd564c6cbbf836dbd15c8af430,0,10495,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase3_apps.ts,100644,eba9c3099717dbcab02006755c4fc763657aea22,0,9137,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase4_utilities.ts,100644,fc32f4de381cc15702b0a57d2e7db5c2f673bd70,0,16738,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase5_system.ts,100644,0ecb39a665dc1e0b4f6600fb9f3e75bc8588aa64,0,10024,.ts,2. Test source code,clean,MOD-13
+scripts/test_phase6_performance_security.ts,100644,552a54c4b5db1e1d5a75f6c51dfe6993b41624af,0,11595,.ts,2. Test source code,clean,MOD-13
+scripts/test_scan_lifecycle.ts,100644,0895471814ffcf1257e2a1b438ffb47165f3e38f,0,3051,.ts,2. Test source code,clean,MOD-13
+scripts/verify_launch.ps1,100644,3b4782105427f483ba8d8fcc7ef5ead6fedaeea4,0,543,.ps1,3. Scripts,clean,MOD-13
+server/applications/discovery.ts,100644,94a3cbf0c3b049f616e86cc0a5fb9bb062a1baa8,0,15979,.ts,1. Original application source,clean,MOD-07
+server/applications/footprint.ts,100644,d2134d3ccb0fe0e60f538f9903b5747d9509734b,0,17352,.ts,1. Original application source,clean,MOD-07
+server/applications/types.ts,100644,71942c9e2f41cb918ba8ee77113dd868ea464aea,0,4149,.ts,1. Original application source,clean,MOD-07
+server/applications/uninstaller.ts,100644,05c8bdb300257126a20babdfa8acc5db385fad99,0,14396,.ts,1. Original application source,clean,MOD-07
+server/cache.ts,100644,23a2467d158865e28c4889c1048618b9328869cb,0,3339,.ts,1. Original application source,clean,MOD-06
+server/explorer-engine.ts,100644,69ba8831d7bfc831663a942b76476193730e9c32,0,21415,.ts,1. Original application source,clean,MOD-03
+server/index.ts,100644,63a0a1429e6ae653740a797622f0ce7c52f4b8e5,0,43512,.ts,1. Original application source,clean,MOD-02
+server/permissions-engine.ts,100644,48eb2576035f659b49b6587e72c337bf7555c1d8,0,5193,.ts,1. Original application source,clean,MOD-09
+server/powershell-runner.ts,100644,68394fa1663b7b3cc6d1bd2c78aefdb80b99f05c,0,815,.ts,1. Original application source,clean,MOD-04
+server/scan-history.ts,100644,89b59053f5837e2809342372b94f76c9995c9976,0,7323,.ts,1. Original application source,clean,MOD-06
+server/scan-manager.ts,100644,05a3df8ca4b72669943f4d73f19538c0869bb179,0,15667,.ts,1. Original application source, M,MOD-06
+server/scanner.ts,100644,065cac10a6183d5ef070850843f6d7990ba789ee,0,23480,.ts,1. Original application source, M,MOD-06
+server/security.ts,100644,320c3f5a2d5c3287ce210b61de2e3fdc7b748824,0,3360,.ts,1. Original application source,clean,MOD-05
+server/settings-engine.ts,100644,ee40a7408ae57499aadc780ff9ef9821fe04f1b6,0,4263,.ts,1. Original application source,clean,MOD-09
+server/types.ts,100644,e50e5eaa1229ff19c8438141047bc79b6f0f163b,0,2747,.ts,1. Original application source,clean,MOD-02
+server/utilities/index.ts,100644,1fa3a94e23cfe32c0de664084046485a0660ca60,0,39061,.ts,1. Original application source,clean,MOD-08
+server/windows-bridge.ts,100644,382cedd95b920e318b597905835c17558b42960d,0,7602,.ts,1. Original application source,clean,MOD-04
+src/App.tsx,100644,4fc803969eda2d316767c0f9487c29985ccfef93,0,40034,.tsx,1. Original application source, M,MOD-10
+src/components/applications/ApplicationCompareModal.tsx,100644,08e3ef2f95caddb5d3d302ee054802143962bd4d,0,18643,.tsx,1. Original application source,clean,MOD-12
+src/components/applications/ApplicationDetailsView.tsx,100644,bd655af15cfdeebd8db0b4c150c493841950b51b,0,26238,.tsx,1. Original application source,clean,MOD-12
+src/components/applications/ApplicationsDashboard.tsx,100644,a585fe76e808d5ef7a8acd0556dd0302635913fe,0,30351,.tsx,1. Original application source,clean,MOD-12
+src/components/applications/DeepUninstallModal.tsx,100644,e54d2ebbc37724f76f2ea6ac964e995326a1b2e5,0,16452,.tsx,1. Original application source,clean,MOD-12
+src/components/DashboardView.tsx,100644,3352a61b6cf65bc9dd16ff0a49664e126d29955b,0,15458,.tsx,1. Original application source,clean,MOD-11
+src/components/drives/DrivesView.tsx,100644,5572563060aceb44c04600fc222b787044c15f84,0,13387,.tsx,1. Original application source,clean,MOD-11
+src/components/DualPaneView.tsx,100644,69dbcf54581a7600be245d8cb2f77bca9ae217b3,0,10708,.tsx,1. Original application source,clean,MOD-11
+src/components/DuplicateFinder.tsx,100644,916a28795ec2b8b7808551f8eb51a399f594808b,0,17776,.tsx,1. Original application source,clean,MOD-12
+src/components/EnrichedListView.tsx,100644,4ce66cb2f22085619a81fde3ed56e280e3c6e251,0,12215,.tsx,1. Original application source, M,MOD-11
+src/components/explorer/FilePropertiesModal.tsx,100644,7cb5c5b790cd57d932eba7bc0121c0167bb9f484,0,13436,.tsx,1. Original application source,clean,MOD-11
+src/components/explorer/TabBar.tsx,100644,4afc4287ecb921179dcab71acc14bae717e25c95,0,3048,.tsx,1. Original application source,clean,MOD-11
+src/components/GridView.tsx,100644,54b9e480792c5fd5855c3df63a145ce8858bf718,0,8140,.tsx,1. Original application source,clean,MOD-11
+src/components/Header.tsx,100644,dd7e7aaad80505631abdddff31e092918ca22223,0,20330,.tsx,1. Original application source,clean,MOD-11
+src/components/LiveInspector.tsx,100644,1755c211c3bb88f9294f9c30edd26cad5e73a7f7,0,17681,.tsx,1. Original application source,clean,MOD-11
+src/components/Modals.tsx,100644,d45d7f60099eb9ed0be5eed1703b03daab64d8ac,0,15480,.tsx,1. Original application source,clean,MOD-11
+src/components/permissions/PermissionsView.tsx,100644,dadda4332864d97576e4e1193e7cb2dc4c081d9b,0,15783,.tsx,1. Original application source,clean,MOD-12
+src/components/preview/AdvancedPreviewModal.tsx,100644,156a67f9a9e27b8093e2cf9142edd5dfa9c7335e,0,12784,.tsx,1. Original application source,clean,MOD-11
+src/components/settings/SettingsView.tsx,100644,f8f91bb3a45bede7c2ca0345e8ba9b4fd46cea82,0,23353,.tsx,1. Original application source,clean,MOD-12
+src/components/Sidebar.tsx,100644,64588344adb26cf99d612781015294dc599e01c1,0,27099,.tsx,1. Original application source,clean,MOD-11
+src/components/storage/LargeFilesView.tsx,100644,f59d4419a372932dca25611c520fc09c172226f4,0,19967,.tsx,1. Original application source,clean,MOD-12
+src/components/storage/ScanHistoryView.tsx,100644,eae0b49a1e580af717412727435e393e23be46b1,0,17146,.tsx,1. Original application source,clean,MOD-12
+src/components/StorageXRayView.tsx,100644,6734e6b8a943e21faf6510d94167cd8596e3357e,0,31824,.tsx,1. Original application source,clean,MOD-12
+src/components/Titlebar.tsx,100644,85985e23c52de3da2330c66f1a8f53c074445b37,0,4311,.tsx,1. Original application source,clean,MOD-11
+src/components/transfers/ActivityCenterDrawer.tsx,100644,35988d3491705985735046cf366e45ac2c70c552,0,5824,.tsx,1. Original application source,clean,MOD-11
+src/components/utilities/SystemUtilitiesView.tsx,100644,6107cb9c20c79721c5a1a50462f06cfba1b0711b,0,59396,.tsx,1. Original application source, M,MOD-12
+src/index.css,100644,b789120db2cb72168dc4c2fa98f6bb61f34278f4,0,1418,.css,1. Original application source,clean,MOD-10
+src/main.tsx,100644,d0aea34de3b01ecd571b1135a81299584307e1f5,0,250,.tsx,1. Original application source,clean,MOD-10
+src/services/api.ts,100644,0cf2ef9bb016094d116a15f7b5c62593b28c9e9d,0,27509,.ts,1. Original application source, M,MOD-10
+src/types/index.ts,100644,c482dde3e2cc0b5e018c1f7d8ff1b78fbd38e956,0,15025,.ts,1. Original application source, M,MOD-10
+src/utils/categories.ts,100644,e4dccc23361e718542b4db872312c9be76b23989,0,2357,.ts,1. Original application source,clean,MOD-10
+src/utils/formatters.ts,100644,f6a901b4274be02b351bd1026b7328bf0b2bc150,0,875,.ts,1. Original application source,clean,MOD-10
+src/utils/treemap.ts,100644,2b4eeb14a725575d7e3c9fa1ad435cb05cc0a986,0,4527,.ts,1. Original application source,clean,MOD-10
+tailwind.config.js,100644,92881f9ccbf8457c34774c435ddbaedfaa8f9baf,0,955,.js,4. Configuration,clean,MOD-14
+tsconfig.json,100644,7851126f5d8944f311e96330e224706782e3896e,0,578,.json,4. Configuration,clean,MOD-14
+vite.config.ts,100644,b71641cb6c8e69bb0fc4fbfaeb98cdf91ec5c8d0,0,489,.ts,4. Configuration,clean,MOD-14

@@ -154,7 +154,7 @@ export const EnrichedListView: React.FC<EnrichedListViewProps> = ({
         <div className="w-44 px-3 flex items-center gap-1.5">
           <span>Storage Share</span>
           {isFolderSizingActive && (
-            <Loader2 className="w-3 h-3 text-[#0072DE] animate-spin" title="Scanning sizes..." />
+            <Loader2 className="w-3 h-3 text-[#0072DE] animate-spin" aria-label="Scanning sizes..." />
           )}
         </div>
 
@@ -307,7 +307,7 @@ export const EnrichedListView: React.FC<EnrichedListViewProps> = ({
                   {/* Modified Date */}
                   <div
                     className="w-36 px-2 flex items-center justify-end opacity-60 font-mono text-[11px] truncate shrink-0"
-                    title={formatDate(item.modifiedAt)}
+                    aria-label={formatDate(item.modifiedAt)}
                   >
                     {item.relativeTime}
                   </div>

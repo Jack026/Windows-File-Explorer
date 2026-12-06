@@ -396,34 +396,36 @@ export class ScanSession extends EventEmitter {
   }
 
   private async shallowMeasureFolder(
-    folderPath: string
-  ): Promise<{ totalBytes: number; fileCount: number }> {
-    let totalBytes = 0;
-    let fileCount = 0;
-    const queue = [folderPath];
+      folderPath: string
+    ): Promise<{ totalBytes: number; fileCount: number }> {
+      let totalBytes = 0;
+      let fileCount = 0;
+      // Use an array as a stack (push/pop) instead of shift() for O(1) operations
+      const queue: string[] = [folderPath];
+      let head = 0;
 
-    while (queue.length > 0) {
-      if (await this.checkPauseOrCancel()) break;
-      const curr = queue.shift()!;
-      try {
-        const entries = await fs.readdir(curr, { withFileTypes: true });
-        for (const entry of entries) {
-          const itemPath = path.join(curr, entry.name);
-          try {
-            if (entry.isDirectory()) {
-              queue.push(itemPath);
-            } else if (entry.isFile()) {
-              const stat = await fs.stat(itemPath);
-              totalBytes += stat.size;
-              fileCount++;
-            }
-          } catch {}
-        }
-      } catch {}
+      while (head < queue.length) {
+        if (await this.checkPauseOrCancel()) break;
+        const curr = queue[head++];
+        try {
+          const entries = await fs.readdir(curr, { withFileTypes: true });
+          for (const entry of entries) {
+            const itemPath = path.join(curr, entry.name);
+            try {
+              if (entry.isDirectory()) {
+                queue.push(itemPath);
+              } else if (entry.isFile()) {
+                const stat = await fs.stat(itemPath);
+                totalBytes += stat.size;
+                fileCount++;
+              }
+            } catch {}
+          }
+        } catch {}
+      }
+
+      return { totalBytes, fileCount };
     }
-
-    return { totalBytes, fileCount };
-  }
 }
 
 export class ScanManager {

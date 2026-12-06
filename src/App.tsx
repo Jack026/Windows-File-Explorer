@@ -467,7 +467,7 @@ export const App: React.FC = () => {
     try {
       const res = await ApiService.undo();
       if (res.success) {
-        showToast('Undo succeeded', res.description);
+        showToast('Undo succeeded', res.message);
         loadDirectory(currentPath);
       } else {
         showToast('Nothing to undo', res.message);
@@ -481,7 +481,7 @@ export const App: React.FC = () => {
     try {
       const res = await ApiService.redo();
       if (res.success) {
-        showToast('Redo succeeded', res.description);
+        showToast('Redo succeeded', res.message);
         loadDirectory(currentPath);
       } else {
         showToast('Nothing to redo', res.message);
@@ -1035,7 +1035,7 @@ export const App: React.FC = () => {
             <PermissionsView
               initialPath={currentPath}
               isDarkMode={isDarkMode}
-              onNavigate={(p) => handleNavigate(p)}
+              onNavigate={(p) => navigateTo(p)}
             />
           )}
 

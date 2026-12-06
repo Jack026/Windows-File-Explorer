@@ -1,0 +1,283 @@
+{
+  "generated_at_utc": "2026-12-06T08:55:28.515427+00:00",
+  "repository": {
+    "name": "Windows File Explorer & Storage Intelligence Platform (smart-explorer)",
+    "github_url": "https://github.com/Jack026/Windows-File-Explorer",
+    "active_branch": "main"
+  },
+  "summary_counts": {
+    "total_repository_files_excl_git_and_presubmission": 17642,
+    "total_non_node_modules_files": 233,
+    "total_directories_excl_git_and_presubmission": 1492,
+    "total_git_tracked_files": 146,
+    "total_untracked_files_excl_node_modules_and_presubmission": 87,
+    "total_untracked_files_incl_node_modules_excl_presubmission": 17496,
+    "modified_tracked_files_in_working_tree": 7,
+    "total_application_source_files_cat1": 54,
+    "total_test_source_files_cat2": 9,
+    "total_operational_scripts_cat3": 7,
+    "total_original_code_and_script_files_cat1_2_3": 70,
+    "total_logical_modules": 14,
+    "frontend_source_files": 35,
+    "backend_source_files": 17,
+    "electron_code_files": 2,
+    "windows_integration_files": 16,
+    "total_typescript_files": 60,
+    "total_javascript_files": 3,
+    "total_python_files_original_repo": 0,
+    "total_powershell_scripts": 5,
+    "total_batch_scripts": 2,
+    "total_test_cases_defined_across_9_scripts": 83,
+    "total_markdown_files": 24,
+    "total_json_files_excl_node_modules": 6,
+    "total_json_files_source_config": 4,
+    "total_configuration_files_cat4": 6,
+    "total_build_release_config_files_cat9": 6,
+    "total_documentation_files_cat5": 6,
+    "total_engineering_reports_cat6": 16,
+    "total_benchmark_report_files_cat7": 2,
+    "total_security_record_files_cat8": 2,
+    "total_third_party_node_modules_files_cat10": 17409,
+    "total_generated_files_cat11": 84
+  },
+  "size_metrics_bytes": {
+    "total_repository_size_excl_git_and_presubmission": 904365251,
+    "non_node_modules_size": 665638373,
+    "original_application_source_size_cat1": 783633,
+    "original_code_test_script_size_cat1_2_3": 880165,
+    "node_modules_size": 238726878,
+    "generated_build_and_release_binaries_size": 660335342,
+    "git_internals_size": 699042119,
+    "git_internals_file_count": 91,
+    "pre_submission_dir_at_scan_time_size": 473656,
+    "pre_submission_dir_at_scan_time_file_count": 24
+  },
+  "dataset_inclusion_breakdown": {
+    "include_immediately": {
+      "files": 102,
+      "bytes": 1252097
+    },
+    "review_required_before_inclusion": {
+      "files": 45,
+      "bytes": 4045683,
+      "paths": [
+        "electron-builder.json",
+        "electron/icon.ico",
+        "electron/icon.png",
+        "public/favicon.ico",
+        "public/icon.ico",
+        "public/icon.png",
+        "reports/CLEANUP-REPORT.md",
+        "resources/icons/master-transparent-1254.png",
+        "resources/icons/png/1024x1024.png",
+        "resources/icons/png/128x128.png",
+        "resources/icons/png/144x144.png",
+        "resources/icons/png/150x150.png",
+        "resources/icons/png/160x160.png",
+        "resources/icons/png/16x16.png",
+        "resources/icons/png/180x180.png",
+        "resources/icons/png/192x192.png",
+        "resources/icons/png/20x20.png",
+        "resources/icons/png/24x24.png",
+        "resources/icons/png/256x256.png",
+        "resources/icons/png/28x28.png",
+        "resources/icons/png/300x300.png",
+        "resources/icons/png/30x30.png",
+        "resources/icons/png/310x310.png",
+        "resources/icons/png/32x32.png",
+        "resources/icons/png/36x36.png",
+        "resources/icons/png/384x384.png",
+        "resources/icons/png/40x40.png",
+        "resources/icons/png/44x44.png",
+        "resources/icons/png/48x48.png",
+        "resources/icons/png/512x512.png",
+        "resources/icons/png/60x60.png",
+        "resources/icons/png/64x64.png",
+        "resources/icons/png/72x72.png",
+        "resources/icons/png/768x768.png",
+        "resources/icons/png/80x80.png",
+        "resources/icons/png/96x96.png",
+        "resources/icons/README.txt",
+        "resources/icons/tauri/128x128.png",
+        "resources/icons/tauri/128x128@2x.png",
+        "resources/icons/tauri/32x32.png",
+        "resources/icons/tauri/icon.ico",
+        "resources/icons/tauri/icon.png",
+        "resources/icons/Windows-File-Explorer.ico",
+        "scripts/generate_cert.ps1",
+        "src/index.d.ts"
+      ]
+    },
+    "exclude_from_dataset": {
+      "non_node_modules_files": 86,
+      "non_node_modules_bytes": 660340593,
+      "node_modules_files": 17409,
+      "node_modules_bytes": 238726878
+    },
+    "estimated_includable_dataset_files_min": 102,
+    "estimated_includable_dataset_files_max": 147,
+    "estimated_includable_dataset_bytes_min": 1252097,
+    "estimated_includable_dataset_bytes_max": 5297780
+  },
+  "category_breakdown": {
+    "11. Generated files": {
+      "files": 84,
+      "bytes": 660335342,
+      "lines": 0
+    },
+    "9. Build and release configuration": {
+      "files": 6,
+      "bytes": 6784,
+      "lines": 110
+    },
+    "4. Configuration": {
+      "files": 6,
+      "bytes": 252592,
+      "lines": 7200
+    },
+    "12. Other": {
+      "files": 41,
+      "bytes": 4040634,
+      "lines": 0
+    },
+    "1. Original application source": {
+      "files": 54,
+      "bytes": 783633,
+      "lines": 20809
+    },
+    "5. Documentation": {
+      "files": 6,
+      "bytes": 25026,
+      "lines": 321
+    },
+    "6. Engineering reports": {
+      "files": 16,
+      "bytes": 85430,
+      "lines": 1359
+    },
+    "3. Scripts": {
+      "files": 7,
+      "bytes": 6648,
+      "lines": 150
+    },
+    "7. Benchmark data": {
+      "files": 2,
+      "bytes": 5479,
+      "lines": 94
+    },
+    "8. Security records": {
+      "files": 2,
+      "bytes": 6921,
+      "lines": 117
+    },
+    "2. Test source code": {
+      "files": 9,
+      "bytes": 89884,
+      "lines": 2043
+    },
+    "10. Third-party dependencies": {
+      "files": 17409,
+      "bytes": 238726878,
+      "lines": 0
+    }
+  },
+  "extension_breakdown_excl_node_modules": {
+    ".json": {
+      "files": 6,
+      "bytes": 252964
+    },
+    ".yml": {
+      "files": 3,
+      "bytes": 1366
+    },
+    "<none>": {
+      "files": 3,
+      "bytes": 3772
+    },
+    ".cer": {
+      "files": 2,
+      "bytes": 1700
+    },
+    ".pfx": {
+      "files": 1,
+      "bytes": 2758
+    },
+    ".cjs": {
+      "files": 3,
+      "bytes": 1369671
+    },
+    ".css": {
+      "files": 2,
+      "bytes": 74538
+    },
+    ".js": {
+      "files": 2,
+      "bytes": 563238
+    },
+    ".ico": {
+      "files": 7,
+      "bytes": 599907
+    },
+    ".png": {
+      "files": 36,
+      "bytes": 4294022
+    },
+    ".html": {
+      "files": 3,
+      "bytes": 5707827
+    },
+    ".md": {
+      "files": 24,
+      "bytes": 121217
+    },
+    ".bat": {
+      "files": 2,
+      "bytes": 827
+    },
+    ".exe": {
+      "files": 4,
+      "bytes": 489724808
+    },
+    ".pak": {
+      "files": 58,
+      "bytes": 66063065
+    },
+    ".dll": {
+      "files": 6,
+      "bytes": 40467400
+    },
+    ".dat": {
+      "files": 1,
+      "bytes": 10824576
+    },
+    ".txt": {
+      "files": 2,
+      "bytes": 1650
+    },
+    ".asar": {
+      "files": 1,
+      "bytes": 43562042
+    },
+    ".bin": {
+      "files": 2,
+      "bytes": 1127672
+    },
+    ".ps1": {
+      "files": 5,
+      "bytes": 5821
+    },
+    ".ts": {
+      "files": 32,
+      "bytes": 370319
+    },
+    ".tsx": {
+      "files": 27,
+      "bytes": 497114
+    },
+    ".d.ts": {
+      "files": 1,
+      "bytes": 99
+    }
+  },
+  "inaccessible_paths": []
+}

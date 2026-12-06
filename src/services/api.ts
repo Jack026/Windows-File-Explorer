@@ -27,6 +27,8 @@ import {
   PermissionReport,
   DiskBenchmarkResult,
   AppSettings,
+  ScanHistoryRecord,
+  ScanComparisonResult,
 } from '../types';
 
 // Connect directly to local Windows filesystem bridge on port 3579
@@ -202,7 +204,7 @@ export class ApiService {
   }
 
   static async fileAction(params: {
-    action: 'open' | 'reveal' | 'openTerminal' | 'openVSCode' | 'trash' | 'rename' | 'createFolder' | 'createFile' | 'copy' | 'move' | 'duplicate';
+    action: 'open' | 'reveal' | 'openTerminal' | 'openVSCode' | 'trash' | 'rename' | 'createFolder' | 'createFile' | 'copy' | 'move' | 'duplicate' | 'cut';
     source: string;
     destination?: string;
     newName?: string;
@@ -520,14 +522,6 @@ export class ApiService {
   // ==========================================
   // System Utilities API
   // ==========================================
-  static async getLargeFiles(targetPath: string, minSize?: number): Promise<{ files: LargeFileItem[]; count: number }> {
-    const url = minSize
-      ? `${API_BASE}/utils/large-files?path=${encodeURIComponent(targetPath)}&minSize=${minSize}`
-      : `${API_BASE}/utils/large-files?path=${encodeURIComponent(targetPath)}`;
-    const res = await fetchWithRetry(url);
-    if (!res.ok) throw new Error('Failed to find large files');
-    return await res.json();
-  }
 
   static async getEmptyFolders(targetPath: string): Promise<{ folders: EmptyFolderItem[]; count: number }> {
     const res = await fetchWithRetry(`${API_BASE}/utils/empty-folders?path=${encodeURIComponent(targetPath)}`);

@@ -135,7 +135,10 @@ export const SystemUtilitiesView: React.FC<SystemUtilitiesViewProps> = ({
   const runLargeFileScan = async () => {
     setIsLoading(true);
     try {
-      const data = await ApiService.getLargeFiles(currentPath, largeThreshold);
+      const data = await ApiService.getLargeFiles({
+        path: currentPath,
+        minSize: largeThreshold,
+      });
       setLargeFiles(data.files || []);
     } catch (err) {
       console.error(err);
@@ -235,15 +238,20 @@ export const SystemUtilitiesView: React.FC<SystemUtilitiesViewProps> = ({
 
   const [startupFilter, setStartupFilter] = useState<string>('all');
 
+  const filteredStartupItems = startupItems.filter((item) => {
+  if (startupFilter === 'all') return true;
+  return (item.category || '').toLowerCase() === startupFilter.toLowerCase();
+  });
+
   const handleToggleStartup = async (item: StartupItem) => {
-    try {
-      await ApiService.toggleStartupItem(item, !item.isEnabled);
-      setStartupItems((prev) =>
-        prev.map((i) => (i.id === item.id ? { ...i, isEnabled: !i.isEnabled } : i))
-      );
-    } catch (err) {
-      console.error(err);
-    }
+  try {
+  await ApiService.toggleStartupItem(item, !item.isEnabled);
+  setStartupItems((prev) =>
+  prev.map((i) => (i.id === item.id ? { ...i, isEnabled: !i.isEnabled } : i))
+  );
+  } catch (err) {
+  console.error(err);
+  }
   };
 
   const handleExportStartup = async (format: 'csv' | 'json') => {

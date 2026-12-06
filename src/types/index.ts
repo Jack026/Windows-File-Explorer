@@ -396,21 +396,6 @@ export interface AppComparisonResult {
 // ==========================================
 // System Utilities Types
 // ==========================================
-export interface LargeFileItem {
-  id: string;
-  name: string;
-  path: string;
-  size: number;
-  formattedSize: string;
-  extension: string;
-  category?: FileCategory;
-  createdAt?: string;
-  modifiedAt: string;
-  accessedAt?: string;
-  relativeTime?: string;
-  isStale?: boolean;
-}
-
 export interface RecycleBinItem {
   id: string;
   name: string;

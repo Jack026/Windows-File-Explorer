@@ -13,6 +13,7 @@ import {
   DuplicateGroup,
 } from './types.js';
 import { WindowsBridge } from './windows-bridge.js';
+import { StorageCache } from './cache.js';
 
 export const CATEGORY_COLORS: Record<FileCategory, string> = {
   media: '#8B5CF6',     // Violet
@@ -308,32 +309,61 @@ export class Scanner {
     onProgress?: (scannedFiles: number, totalBytes: number) => void,
     abortSignal?: { isAborted: boolean }
   ): Promise<StorageXRayReport> {
-    const startTime = Date.now();
-    const normalized = path.resolve(targetPath);
+      const startTime = Date.now();
+      const normalized = path.resolve(targetPath);
 
-    const categoryMap: Record<FileCategory, { totalBytes: number; fileCount: number }> = {
-      media: { totalBytes: 0, fileCount: 0 },
-      code: { totalBytes: 0, fileCount: 0 },
-      archive: { totalBytes: 0, fileCount: 0 },
-      document: { totalBytes: 0, fileCount: 0 },
-      executable: { totalBytes: 0, fileCount: 0 },
-      system: { totalBytes: 0, fileCount: 0 },
-      other: { totalBytes: 0, fileCount: 0 },
-    };
+      // Fast-path: return cached report when available
+      const cached = StorageCache.get(normalized, 5 * 60 * 1000);
+      if (cached && cached.totalBytes > 0) {
+        return {
+          rootPath: normalized,
+          totalBytes: cached.totalBytes,
+          formattedTotalSize: cached.formattedSize,
+          totalFiles: cached.fileCount,
+          totalFolders: cached.folderCount,
+          durationMs: 0,
+          categories: [],
+          treemapRoot: {
+            id: normalized,
+            name: path.basename(normalized) || normalized,
+            path: normalized,
+            size: cached.totalBytes,
+            formattedSize: cached.formattedSize,
+            category: 'other',
+            color: CATEGORY_COLORS.other,
+            isDirectory: true,
+            children: [],
+          },
+          largestFiles: [],
+          bloatItems: [],
+          potentialReclaimBytes: 0,
+          formattedPotentialReclaim: '0 B',
+        };
+      }
 
-    const allLargeFiles: FileItem[] = [];
-    const bloatItems: BloatItem[] = [];
-    let grandTotalBytes = 0;
-    let grandTotalFiles = 0;
-    let grandTotalFolders = 0;
-    let progressCounter = 0;
+      const categoryMap: Record<FileCategory, { totalBytes: number; fileCount: number }> = {
+        media: { totalBytes: 0, fileCount: 0 },
+        code: { totalBytes: 0, fileCount: 0 },
+        archive: { totalBytes: 0, fileCount: 0 },
+        document: { totalBytes: 0, fileCount: 0 },
+        executable: { totalBytes: 0, fileCount: 0 },
+        system: { totalBytes: 0, fileCount: 0 },
+        other: { totalBytes: 0, fileCount: 0 },
+      };
 
-    // Recursive walk that builds TreemapNode
-    async function walk(
-      currentPath: string,
-      currentDepth: number
-    ): Promise<TreemapNode> {
-      const name = path.basename(currentPath) || currentPath;
+      const allLargeFiles: FileItem[] = [];
+      const bloatItems: BloatItem[] = [];
+      let grandTotalBytes = 0;
+      let grandTotalFiles = 0;
+      let grandTotalFolders = 0;
+            let progressCounter = 0;
+
+          // Recursive walk that builds TreemapNode
+          async function walk(
+            currentPath: string,
+            currentDepth: number
+          ): Promise<TreemapNode> {
+            const name = path.basename(currentPath) || currentPath;
       let nodeTotalBytes = 0;
       let nodeItemCount = 0;
       const childNodes: TreemapNode[] = [];

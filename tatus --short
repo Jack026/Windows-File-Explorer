@@ -1,0 +1,21 @@
+fd5492ce | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | feat: add code signing certificate generation and installation scripts
+7659e406 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | fix: publish release assets through GitHub Actions
+232e3592 | Jack026 | 107715541+Jack026@users.noreply.github.com | 2026-11-14 | Prevent implicit release publishing
+60775fd6 | Jack026 | 107715541+Jack026@users.noreply.github.com | 2026-11-14 | Initial plan
+7fa66f5c | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | chore: complete repository release setup
+3c96677d | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | Initial commit
+8087b4e4 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | On main: preserve release matrix change during push cleanup
+9e35f7a8 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | On main: preserve release matrix change during push cleanup
+1b44574b | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | index on main: 334c796a chore: ignore generated build artifacts
+4738357a | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | chore: ignore generated build artifacts
+334c796a | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | chore: ignore generated build artifacts
+dc42b9c1 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | feat: add security and validation module for Windows file paths
+68f3b342 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-14 | feat: add security and validation module for Windows file paths
+bbff4a49 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | pushh
+895fbaf6 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | pushh
+a4371116 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | r
+749f1413 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | r
+402fc5e0 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | feat: add ScanHistoryView component for tracking and comparing storage scans
+3a4cb587 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | feat: add ScanHistoryView component for tracking and comparing storage scans
+82612049 | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | first commit
+156b8e5a | Sourav Jyoti Sahariah | souravjyotisahariah@gmail.com | 2026-11-13 | first commit

@@ -1,0 +1,434 @@
+relative_path_or_scope,exclusion_type,file_count,size_bytes,git_tracked,reason_for_exclusion
+.cache/settings.json,11. Generated files,1,813,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+build/certificate.pfx,9. Build and release configuration,1,2758,false,Private self-signed PFX certificate keypair (gitignored); must never be included in public or Hashlist datasets.
+dist-server/index.cjs,11. Generated files,1,1365510,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/assets/index-B7q6Bdp6.css,11. Generated files,1,73120,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/assets/index-CVa-hc1B.js,11. Generated files,1,562283,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/favicon.ico,11. Generated files,1,85701,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/icon.ico,11. Generated files,1,85701,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/icon.png,11. Generated files,1,684386,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+dist/index.html,11. Generated files,1,997,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-Setup.exe,11. Generated files,1,125841384,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/chrome_100_percent.pak,11. Generated files,1,568479,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/chrome_200_percent.pak,11. Generated files,1,927818,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/d3dcompiler_47.dll,11. Generated files,1,4753864,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/dxcompiler.dll,11. Generated files,1,25779712,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/electron_wer.dll,11. Generated files,1,425472,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/ffmpeg.dll,11. Generated files,1,3097600,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/icudtl.dat,11. Generated files,1,10824576,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/LICENSE.electron.txt,11. Generated files,1,1096,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/LICENSES.chromium.html,11. Generated files,1,5705935,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/af.pak,11. Generated files,1,641339,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/am.pak,11. Generated files,1,1037302,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ar.pak,11. Generated files,1,1143050,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/bg.pak,11. Generated files,1,1189898,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/bn.pak,11. Generated files,1,1526566,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ca.pak,11. Generated files,1,724870,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/cs.pak,11. Generated files,1,753878,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/da.pak,11. Generated files,1,674463,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/de.pak,11. Generated files,1,728044,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/el.pak,11. Generated files,1,1309811,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/en-GB.pak,11. Generated files,1,585046,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/en-US.pak,11. Generated files,1,592299,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/es-419.pak,11. Generated files,1,714500,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/es.pak,11. Generated files,1,710843,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/et.pak,11. Generated files,1,649737,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/fa.pak,11. Generated files,1,1078279,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/fi.pak,11. Generated files,1,663455,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/fil.pak,11. Generated files,1,748590,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/fr.pak,11. Generated files,1,774089,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/gu.pak,11. Generated files,1,1508809,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/he.pak,11. Generated files,1,941003,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/hi.pak,11. Generated files,1,1601863,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/hr.pak,11. Generated files,1,724777,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/hu.pak,11. Generated files,1,775366,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/id.pak,11. Generated files,1,642959,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/it.pak,11. Generated files,1,700983,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ja.pak,11. Generated files,1,853529,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/kn.pak,11. Generated files,1,1738870,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ko.pak,11. Generated files,1,730396,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/lt.pak,11. Generated files,1,785117,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/lv.pak,11. Generated files,1,782864,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ml.pak,11. Generated files,1,1785503,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/mr.pak,11. Generated files,1,1481173,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ms.pak,11. Generated files,1,677751,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/nb.pak,11. Generated files,1,643919,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/nl.pak,11. Generated files,1,671742,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/pl.pak,11. Generated files,1,751664,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/pt-BR.pak,11. Generated files,1,705491,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/pt-PT.pak,11. Generated files,1,708345,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ro.pak,11. Generated files,1,733934,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ru.pak,11. Generated files,1,1212098,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/sk.pak,11. Generated files,1,766398,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/sl.pak,11. Generated files,1,729966,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/sr.pak,11. Generated files,1,1124214,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/sv.pak,11. Generated files,1,654571,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/sw.pak,11. Generated files,1,692178,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ta.pak,11. Generated files,1,1773876,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/te.pak,11. Generated files,1,1648207,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/th.pak,11. Generated files,1,1377527,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/tr.pak,11. Generated files,1,706650,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/uk.pak,11. Generated files,1,1225347,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/ur.pak,11. Generated files,1,1060438,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/vi.pak,11. Generated files,1,839393,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/zh-CN.pak,11. Generated files,1,600098,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/locales/zh-TW.pak,11. Generated files,1,592026,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/resources.pak,11. Generated files,1,13371664,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/resources/app-update.yml,11. Generated files,1,131,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/resources/app.asar,11. Generated files,1,43562042,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/resources/elevate.exe,11. Generated files,1,122480,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/snapshot_blob.bin,11. Generated files,1,374320,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/v8_context_snapshot.bin,11. Generated files,1,753352,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/vk_swiftshader.dll,11. Generated files,1,5453312,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/vk_swiftshader_icd.json,11. Generated files,1,106,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/vulkan-1.dll,11. Generated files,1,957440,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer-win-x64/Windows File Explorer.exe,11. Generated files,1,250155120,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+release/Windows-File-Explorer.exe,11. Generated files,1,113605824,false,"Generated build/runtime output or local cache (.cache/, dist/, dist-server/, release binaries); reproducible from source."
+tatus --short,12. Other,1,2493,false,Accidental untracked CLI git log output dump containing raw personal email addresses (UR-07).
+node_modules/.bin,10. Third-party dependencies,99,64770,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/.package-lock.json,10. Third-party dependencies,1,200675,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron-internal/extract-zip,10. Third-party dependencies,16,7493815,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/asar,10. Third-party dependencies,41,182315,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/fuses,10. Third-party dependencies,66,240019,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/get,10. Third-party dependencies,30,71665,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/notarize,10. Third-party dependencies,63,191828,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/osx-sign,10. Third-party dependencies,66,208977,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/rebuild,10. Third-party dependencies,75,156475,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/universal,10. Third-party dependencies,137,699014,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@electron/windows-sign,10. Third-party dependencies,78,591719,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@esbuild/win32-x64,10. Third-party dependencies,3,11695109,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@isaacs/fs-minipass,10. Third-party dependencies,13,100617,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@jridgewell/gen-mapping,10. Third-party dependencies,31,93797,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@jridgewell/remapping,10. Third-party dependencies,32,59366,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@jridgewell/resolve-uri,10. Third-party dependencies,8,53365,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@jridgewell/sourcemap-codec,10. Third-party dependencies,32,96626,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@jridgewell/trace-mapping,10. Third-party dependencies,52,146724,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@malept/cross-spawn-promise,10. Third-party dependencies,6,24933,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@malept/flatpak-bundler,10. Third-party dependencies,37,151512,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@noble/hashes,10. Third-party dependencies,247,1145416,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@oxc-project/types,10. Third-party dependencies,4,44596,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@peculiar/asn1-schema,10. Third-party dependencies,54,110247,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@peculiar/json-schema,10. Third-party dependencies,28,51918,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@peculiar/utils,10. Third-party dependencies,82,146759,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@peculiar/webcrypto,10. Third-party dependencies,6,209099,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@rolldown/binding-win32-x64-msvc,10. Third-party dependencies,3,23151046,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@rolldown/pluginutils,10. Third-party dependencies,8,26794,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@sindresorhus/is,10. Third-party dependencies,7,57457,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@szmarczak/http-timer,10. Third-party dependencies,5,10824,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@tailwindcss/node,10. Third-party dependencies,11,130749,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@tailwindcss/oxide,10. Third-party dependencies,4,29783,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@tailwindcss/oxide-wasm32-wasi,10. Third-party dependencies,115,6561250,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@tailwindcss/oxide-win32-x64-msvc,10. Third-party dependencies,4,3246765,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@tailwindcss/vite,10. Third-party dependencies,5,12016,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/body-parser,10. Third-party dependencies,4,7888,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/cacheable-request,10. Third-party dependencies,4,9281,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/connect,10. Third-party dependencies,4,5907,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/cors,10. Third-party dependencies,4,6148,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/debug,10. Third-party dependencies,4,6478,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/express,10. Third-party dependencies,4,7576,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/express-serve-static-core,10. Third-party dependencies,4,45367,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/fs-extra,10. Third-party dependencies,4,27909,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/http-cache-semantics,10. Third-party dependencies,4,12149,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/http-errors,10. Third-party dependencies,4,6827,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/keyv,10. Third-party dependencies,4,6123,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/ms,10. Third-party dependencies,4,5101,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/node,10. Third-party dependencies,92,2586357,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/prismjs,10. Third-party dependencies,7,20345,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/qs,10. Third-party dependencies,4,7564,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/range-parser,10. Third-party dependencies,4,4615,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/react,10. Third-party dependencies,16,408108,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/react-dom,10. Third-party dependencies,17,32862,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/responselike,10. Third-party dependencies,4,4604,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/send,10. Third-party dependencies,4,9006,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@types/serve-static,10. Third-party dependencies,4,8660,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@typescript/typescript-win32-x64,10. Third-party dependencies,113,28365027,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@vitejs/plugin-react,10. Third-party dependencies,10,47551,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/@xmldom/xmldom,10. Third-party dependencies,13,217513,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/abbrev,10. Third-party dependencies,4,5121,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/accepts,10. Third-party dependencies,5,16917,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/agent-base,10. Third-party dependencies,11,23962,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ajv,10. Third-party dependencies,466,1033496,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ansi-regex,10. Third-party dependencies,5,9373,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ansi-styles,10. Third-party dependencies,5,17488,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/app-builder-lib,10. Third-party dependencies,671,5181370,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/argparse,10. Third-party dependencies,7,171548,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/asn1js,10. Third-party dependencies,6,342202,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/async,10. Third-party dependencies,137,807741,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/async-exit-hook,10. Third-party dependencies,5,11738,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/asynckit,10. Third-party dependencies,20,27362,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/at-least-node,10. Third-party dependencies,4,2625,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/aws4,10. Third-party dependencies,5,23399,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/balanced-match,10. Third-party dependencies,13,17584,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/base64-js,10. Third-party dependencies,6,9624,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/bluebird,10. Third-party dependencies,45,632380,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/body-parser,10. Third-party dependencies,10,42899,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/boolean,10. Third-party dependencies,18,12474,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/brace-expansion,10. Third-party dependencies,13,133109,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/buffer-from,10. Third-party dependencies,4,5047,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/builder-util,10. Third-party dependencies,59,234300,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/builder-util-runtime,10. Third-party dependencies,45,192020,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/bytes,10. Third-party dependencies,5,12270,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/bytestreamjs,10. Third-party dependencies,24,169984,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cacheable-lookup,10. Third-party dependencies,5,23919,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cacheable-request,10. Third-party dependencies,4,16750,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/call-bind-apply-helpers,10. Third-party dependencies,21,15952,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/call-bound,10. Third-party dependencies,11,17106,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/chalk,10. Third-party dependencies,12,44342,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/chownr,10. Third-party dependencies,13,22048,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/chromium-pickle-js,10. Third-party dependencies,4,11695,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ci-info,10. Third-party dependencies,7,30685,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cliui,10. Third-party dependencies,7,57360,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/clone-response,10. Third-party dependencies,4,4526,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/clsx,10. Third-party dependencies,10,8555,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/color-convert,10. Third-party dependencies,7,27189,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/color-name,10. Third-party dependencies,4,6693,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/combined-stream,10. Third-party dependencies,5,11514,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/commander,10. Third-party dependencies,6,106839,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/compare-version,10. Third-party dependencies,3,1962,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/concat-map,10. Third-party dependencies,7,4861,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/concurrently,10. Third-party dependencies,82,418457,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/content-disposition,10. Third-party dependencies,6,48581,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/content-type,10. Third-party dependencies,6,23136,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cookie,10. Third-party dependencies,5,23382,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cookie-signature,10. Third-party dependencies,5,4993,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/core-util-is,10. Third-party dependencies,4,4982,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cors,10. Third-party dependencies,4,19956,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cross-dirname,10. Third-party dependencies,5,10449,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/cross-spawn,10. Third-party dependencies,26,38971,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/csstype,10. Third-party dependencies,5,1253449,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/debug,10. Third-party dependencies,7,42793,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/decompress-response,10. Third-party dependencies,10,11475,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/defer-to-connect,10. Third-party dependencies,5,5444,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/define-data-property,10. Third-party dependencies,11,30851,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/define-properties,10. Third-party dependencies,9,12890,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/delayed-stream,10. Third-party dependencies,6,8021,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/depd,10. Third-party dependencies,6,27117,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/detect-libc,10. Third-party dependencies,8,26437,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/detect-node,10. Third-party dependencies,6,2761,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/dir-compare,10. Third-party dependencies,148,281614,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/dmg-builder,10. Third-party dependencies,18,119331,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/dotenv,10. Third-party dependencies,12,76591,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/dotenv-expand,10. Third-party dependencies,9,18085,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/dunder-proto,10. Third-party dependencies,15,13003,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/duplexer2,10. Third-party dependencies,4,6403,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ee-first,10. Third-party dependencies,4,6259,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ejs,10. Third-party dependencies,10,142835,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/electron,10. Third-party dependencies,131,3945082,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/electron-builder,10. Third-party dependencies,158,695541,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/electron-builder-squirrel-windows,10. Third-party dependencies,7,47247,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/electron-publish,10. Third-party dependencies,71,282959,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/electron-winstaller,10. Third-party dependencies,94,30133817,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/emoji-regex,10. Third-party dependencies,6,34544,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/encodeurl,10. Third-party dependencies,4,7832,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/end-of-stream,10. Third-party dependencies,4,6295,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/enhanced-resolve,10. Third-party dependencies,118,545286,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/env-paths,10. Third-party dependencies,5,9815,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/err-code,10. Third-party dependencies,10,12280,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/es-define-property,10. Third-party dependencies,11,10217,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/es-errors,10. Third-party dependencies,22,12324,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/es-object-atoms,10. Third-party dependencies,16,11967,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/es-set-tostringtag,10. Third-party dependencies,10,14544,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/es6-error,10. Third-party dependencies,7,9858,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/esbuild,10. Third-party dependencies,7,147361,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/escalade,10. Third-party dependencies,11,12385,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/escape-html,10. Third-party dependencies,4,3660,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/escape-string-regexp,10. Third-party dependencies,5,3790,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/etag,10. Third-party dependencies,5,10809,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/exponential-backoff,10. Third-party dependencies,47,55183,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/express,10. Third-party dependencies,10,76638,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fast-deep-equal,10. Third-party dependencies,11,12966,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fast-uri,10. Third-party dependencies,47,241202,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fdir,10. Third-party dependencies,7,53291,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/filelist,10. Third-party dependencies,20,97303,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/finalhandler,10. Third-party dependencies,5,18111,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/form-data,10. Third-party dependencies,19,307712,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/forwarded,10. Third-party dependencies,5,5876,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fresh,10. Third-party dependencies,5,10289,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fs-extra,10. Third-party dependencies,31,63278,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/fs.realpath,10. Third-party dependencies,5,13433,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/function-bind,10. Third-party dependencies,12,31427,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/get-caller-file,10. Third-party dependencies,6,4719,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/get-east-asian-width,10. Third-party dependencies,8,14724,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/get-intrinsic,10. Third-party dependencies,9,46542,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/get-proto,10. Third-party dependencies,15,10840,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/get-stream,10. Third-party dependencies,6,12397,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/glob,10. Third-party dependencies,19,131026,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/global-agent,10. Third-party dependencies,73,125107,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/globalthis,10. Third-party dependencies,17,23665,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/gopd,10. Third-party dependencies,12,9869,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/got,10. Third-party dependencies,49,269023,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/graceful-fs,10. Third-party dependencies,7,33272,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/has-flag,10. Third-party dependencies,5,4419,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/has-property-descriptors,10. Third-party dependencies,9,10911,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/has-symbols,10. Third-party dependencies,16,23409,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/has-tostringtag,10. Third-party dependencies,16,17603,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/hasown,10. Third-party dependencies,10,10332,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/hosted-git-info,10. Third-party dependencies,6,24404,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/http-cache-semantics,10. Third-party dependencies,4,50444,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/http-errors,10. Third-party dependencies,5,19064,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/http-proxy-agent,10. Third-party dependencies,7,17260,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/http2-wrapper,10. Third-party dependencies,13,53109,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/https-proxy-agent,10. Third-party dependencies,11,27706,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/iconv-lite,10. Third-party dependencies,27,344185,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/inflight,10. Third-party dependencies,4,3762,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/inherits,10. Third-party dependencies,5,3958,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ipaddr.js,10. Third-party dependencies,6,42145,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/is-fullwidth-code-point,10. Third-party dependencies,5,4994,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/is-promise,10. Third-party dependencies,6,2958,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/isarray,10. Third-party dependencies,8,3886,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/isbinaryfile,10. Third-party dependencies,5,12868,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/isexe,10. Third-party dependencies,41,64013,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/jake,10. Third-party dependencies,41,175071,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/jiti,10. Third-party dependencies,16,1751293,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/js-yaml,10. Third-party dependencies,36,960180,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/json-buffer,10. Third-party dependencies,6,5404,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/json-schema-traverse,10. Third-party dependencies,12,22220,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/json-stringify-safe,10. Third-party dependencies,9,12722,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/json5,10. Third-party dependencies,20,235198,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/jsonfile,10. Third-party dependencies,5,10943,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/keyv,10. Third-party dependencies,4,27751,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lazy-val,10. Third-party dependencies,5,2583,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lightningcss,10. Third-party dependencies,14,513814,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lightningcss-win32-x64-msvc,10. Third-party dependencies,4,9501288,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lodash,10. Third-party dependencies,1051,1413741,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lowercase-keys,10. Third-party dependencies,5,2781,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lru-cache,10. Third-party dependencies,4,15643,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/lucide-react,10. Third-party dependencies,4760,39016218,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/magic-string,10. Third-party dependencies,5,104305,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/matcher,10. Third-party dependencies,5,8819,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/math-intrinsics,10. Third-party dependencies,38,17323,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/media-typer,10. Third-party dependencies,5,9299,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/merge-descriptors,10. Third-party dependencies,5,4373,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/mime,10. Third-party dependencies,10,60114,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/mime-db,10. Third-party dependencies,6,225566,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/mime-types,10. Third-party dependencies,6,22871,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/mimic-response,10. Third-party dependencies,4,3584,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/minimatch,10. Third-party dependencies,53,536122,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/minimist,10. Third-party dependencies,24,54477,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/minipass,10. Third-party dependencies,13,366791,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/minizlib,10. Third-party dependencies,21,117811,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/mkdirp,10. Third-party dependencies,6,7688,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/ms,10. Third-party dependencies,4,6721,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/nanoid,10. Third-party dependencies,26,26808,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/negotiator,10. Third-party dependencies,9,24407,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/node-abi,10. Third-party dependencies,6,19019,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/node-api-version,10. Third-party dependencies,6,5825,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/node-gyp,10. Third-party dependencies,338,3166086,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/node-int64,10. Third-party dependencies,6,16268,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/nopt,10. Third-party dependencies,8,28128,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/normalize-url,10. Third-party dependencies,5,21244,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/object-assign,10. Third-party dependencies,4,5493,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/object-inspect,10. Third-party dependencies,34,102920,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/object-keys,10. Third-party dependencies,11,26544,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/on-finished,10. Third-party dependencies,4,12172,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/once,10. Third-party dependencies,4,4046,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/p-cancelable,10. Third-party dependencies,5,13542,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/p-limit,10. Third-party dependencies,5,7754,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/parseurl,10. Third-party dependencies,5,10299,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/path-is-absolute,10. Third-party dependencies,4,3616,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/path-key,10. Third-party dependencies,5,4553,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/path-to-regexp,10. Third-party dependencies,6,59680,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/pe-library,10. Third-party dependencies,81,279521,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/picocolors,10. Third-party dependencies,7,6373,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/picomatch,10. Third-party dependencies,10,93759,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/pkijs,10. Third-party dependencies,6,1961953,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/plist,10. Third-party dependencies,14,687198,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/postcss,10. Third-party dependencies,55,220843,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/postject,10. Third-party dependencies,21,5041323,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/prismjs,10. Third-party dependencies,700,2052735,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/proc-log,10. Third-party dependencies,4,12573,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/process-nextick-args,10. Third-party dependencies,4,3175,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/progress,10. Third-party dependencies,7,15499,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/promise-retry,10. Third-party dependencies,8,15556,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/proper-lockfile,10. Third-party dependencies,8,29875,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/proxy-addr,10. Third-party dependencies,5,16326,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/pump,10. Third-party dependencies,10,8913,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/pvtsutils,10. Third-party dependencies,6,40763,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/pvutils,10. Third-party dependencies,6,31508,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/qs,10. Third-party dependencies,20,459008,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/quick-lru,10. Third-party dependencies,5,8645,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/range-parser,10. Third-party dependencies,5,8967,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/raw-body,10. Third-party dependencies,5,18495,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/react,10. Third-party dependencies,27,178663,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/react-dom,10. Third-party dependencies,43,8067632,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/read-binary-file-arch,10. Third-party dependencies,6,6624,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/readable-stream,10. Third-party dependencies,24,88115,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/require-directory,10. Third-party dependencies,7,12071,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/require-from-string,10. Third-party dependencies,4,3422,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/resedit,10. Third-party dependencies,149,355386,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/resolve-alpn,10. Third-party dependencies,4,4645,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/responselike,10. Third-party dependencies,4,4685,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/retry,10. Third-party dependencies,17,32210,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/rimraf,10. Third-party dependencies,5,15232,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/roarr,10. Third-party dependencies,27,67677,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/rolldown,10. Third-party dependencies,54,884684,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/router,10. Third-party dependencies,7,46851,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/rxjs,10. Third-party dependencies,2277,4497673,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/safe-buffer,10. Third-party dependencies,5,31686,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/safer-buffer,10. Third-party dependencies,7,42299,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/sanitize-filename,10. Third-party dependencies,11,19178,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/sax,10. Third-party dependencies,4,61678,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/scheduler,10. Third-party dependencies,15,82659,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/semver,10. Third-party dependencies,54,118657,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/semver-compare,10. Third-party dependencies,8,4051,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/send,10. Third-party dependencies,4,32200,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/serialize-error,10. Third-party dependencies,5,6902,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/serve-static,10. Third-party dependencies,4,14335,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/setprototypeof,10. Third-party dependencies,6,4025,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/shebang-command,10. Third-party dependencies,4,2556,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/shebang-regex,10. Third-party dependencies,5,2828,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/shell-quote,10. Third-party dependencies,11,26348,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/side-channel,10. Third-party dependencies,12,22864,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/side-channel-list,10. Third-party dependencies,13,16973,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/side-channel-map,10. Third-party dependencies,12,13348,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/side-channel-weakmap,10. Third-party dependencies,12,14667,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/signal-exit,10. Third-party dependencies,5,9958,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/simple-update-notifier,10. Third-party dependencies,16,25785,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/source-map,10. Third-party dependencies,20,805224,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/source-map-js,10. Third-party dependencies,18,142723,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/source-map-support,10. Third-party dependencies,7,85177,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/sprintf-js,10. Third-party dependencies,11,39879,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/stat-mode,10. Third-party dependencies,6,25659,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/statuses,10. Third-party dependencies,6,12505,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/string-width,10. Third-party dependencies,5,7773,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/string_decoder,10. Third-party dependencies,5,15298,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/strip-ansi,10. Third-party dependencies,5,4276,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/sumchecker,10. Third-party dependencies,10,226471,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/supports-color,10. Third-party dependencies,7,10717,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tailwind-merge,10. Third-party dependencies,36,1052654,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tailwindcss,10. Third-party dependencies,34,787200,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tapable,10. Third-party dependencies,20,73418,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tar,10. Third-party dependencies,262,2378922,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/temp,10. Third-party dependencies,4,17038,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/temp-file,10. Third-party dependencies,5,18379,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tiny-async-pool,10. Third-party dependencies,15,77552,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tinyglobby,10. Third-party dependencies,7,39288,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tmp,10. Third-party dependencies,4,40248,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tmp-promise,10. Third-party dependencies,9,17628,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/toidentifier,10. Third-party dependencies,5,4685,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tree-kill,10. Third-party dependencies,6,7816,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/truncate-utf8-bytes,10. Third-party dependencies,10,5419,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tslib,10. Third-party dependencies,14,92088,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/tsx,10. Third-party dependencies,30,396881,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/type-fest,10. Third-party dependencies,28,88495,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/type-is,10. Third-party dependencies,5,21269,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/typescript,10. Third-party dependencies,416,2497498,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/undici,10. Third-party dependencies,210,1693130,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/undici-types,10. Third-party dependencies,48,120779,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/universalify,10. Third-party dependencies,4,4675,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/unpipe,10. Third-party dependencies,5,4311,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/unzipper,10. Third-party dependencies,50,112338,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/utf8-byte-length,10. Third-party dependencies,10,6352,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/util-deprecate,10. Third-party dependencies,6,5481,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/vary,10. Third-party dependencies,5,8747,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/vite,10. Third-party dependencies,37,2405422,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/webcrypto-core,10. Third-party dependencies,6,156070,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/which,10. Third-party dependencies,5,7477,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/wrap-ansi,10. Third-party dependencies,5,11484,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/wrappy,10. Third-party dependencies,4,2961,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/xmlbuilder,10. Third-party dependencies,50,321263,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/y18n,10. Third-party dependencies,9,23435,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/yallist,10. Third-party dependencies,5,14752,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/yargs,10. Third-party dependencies,58,231436,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/yargs-parser,10. Third-party dependencies,10,85628,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
+node_modules/yocto-queue,10. Third-party dependencies,5,6027,false,Third-party npm package directory (excluded from original source code; tracked via package-lock.json).
